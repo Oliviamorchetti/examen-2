@@ -1,0 +1,31 @@
+.contact {
+  padding: 1.5rem;
+  background-color: #fffef1;
+  padding-bottom: 2.5rem;
+
+  h2 {
+    margin-bottom: 2rem;
+  }
+}
+
+.contact-paragraph {
+  color: black;
+  font-family: roboto mono;
+}
+
+.contact-list {
+  li {
+    font-family: roboto mono;
+  }
+}
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.06rem;
+}
+
+.contact-sections {
+  display: flex;
+  flex-direction: column;
+}
