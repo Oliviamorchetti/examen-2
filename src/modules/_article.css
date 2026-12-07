@@ -7,7 +7,13 @@
   margin: 0 auto;
 }
 
-.article img {
-  width: 100%;
-  height: auto;
+.article-gap {
+  display: flex;
+  gap: 2rem;
+  flex-direction: column;
+}
+
+.article-vinyle {
+  width: 75%;
+  margin: 0 auto;
 }
